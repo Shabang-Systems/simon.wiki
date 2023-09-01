@@ -55,4 +55,4 @@ As with before, you can use the `export` directive in your bash shell or inline 
 
 ### Run the code!
 
-You are now ready to ~~rock~~ Simon! Follow the usage examples in `tutorial.py` [available here](https://github.com/Shabang-Systems/simon/blob/main/tutorial.py) get a full overview of the Python API.
+You are now ready to ~~rock~~ Simon! Follow the usage examples in `tutorial.py` [available here](https://github.com/Shabang-Systems/simon/blob/main/examples/tutorial.py) get a full overview of the Python API.
