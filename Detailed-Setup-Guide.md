@@ -8,7 +8,7 @@ Simon is a Python package to support semantic and LLM based search tasks. You in
     - To set it up on your local machine, follow [the instructions available here](https://www.postgresql.org/download/).
     - If setting up remotely, identify and follow the instructions of your cloud provider.
 
-2. After setting up postgres, install the `vector` plugin [available here](https://github.com/pgvector/pgvector) (and already installed on most major cloud providers---just find instructions on how to enable it) to support Simon. 
+2. After setting up postgres, install the `vector` plugin [available here](https://github.com/pgvector/pgvector) (and already installed on most major cloud providers—just find instructions on how to enable it) to support Simon. 
 
 3. You will also need OpenAI credentials. This will be available be either with the OpenAI public API, or Azure OpenAI Services.
 
