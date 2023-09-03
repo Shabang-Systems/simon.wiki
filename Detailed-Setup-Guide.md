@@ -4,13 +4,15 @@
 Simon is a Python package to support semantic and LLM based search tasks. You interface with it like any other Python library; however, as it relies on an external database for storage services, we have some extra setup steps. 
 
 ### Database and Credentials
-You will need to first setup an instance of Postgresql (**version 15**) on either a remote server or on your local machine. To set it up on your local machine, follow [the instructions available here](https://www.postgresql.org/download/). If setting up remotely, identify and follow the instructions of your cloud provider.
+1. You will need to first setup an instance of Postgresql (**version 15**) on either a remote server or on your local machine.
+    - To set it up on your local machine, follow [the instructions available here](https://www.postgresql.org/download/).
+    - If setting up remotely, identify and follow the instructions of your cloud provider.
 
-After setting up postgres, install the `vector` plugin [available here](https://github.com/pgvector/pgvector) (and already installed on most major cloud providers---just find instructions on how to enable it) to support Simon. 
+2. After setting up postgres, install the `vector` plugin [available here](https://github.com/pgvector/pgvector) (and already installed on most major cloud providers---just find instructions on how to enable it) to support Simon. 
 
-You will also need OpenAI credentials. This will be available be either with the OpenAI public API, or Azure OpenAI Services.
+3. You will also need OpenAI credentials. This will be available be either with the OpenAI public API, or Azure OpenAI Services.
 
-Get the postgres connection credentials (for local installations, they are often `localhost:5432`, username `postgres` and no password; please refer to your distribution's instructions) and OpenAI credentials, and keep it for use in the steps below. 
+4. Get the postgres connection credentials (for local installations, they are often `localhost:5432`, username `postgres` and no password; please refer to your distribution's instructions) and OpenAI credentials, and keep it for use in the steps below. 
 
 ### Java
 If you would like to perform OCR or textual extraction from PDFs/impges with Simon, you optionally need Java installed/available to run `Tika` which is used for fetching/manipulating external data.
