@@ -37,11 +37,9 @@ pip install simon-search
 all versions are figured with `Python 3.11`; all versions `>3.9` should be supported.
 
 ### Set Environment Variables
-There are a few secret credentials (database, OpenAI) that we mentioned above. You can manually enter these credentials and configure OpenAI each time you use Simon using the `simon.create_context` function. However, we heavily recommend creating an `.env` file to store the credentials so you don't have type them in each time (or accidentally commit them :p).
+(`simon.create_context` requires some (eg. OpenAI, database) secrets. You can store these in a `.env` file just set them as environment variables.)
 
-To do this, create a `.env` file *in the directory* in which you plan to use Simon. Copy the `.env.example` [available at this link](https://github.com/Shabang-Systems/simon/blob/main/.env.example) and set values after the = sign.
-
-If you don't want to create an `.env` file, you can also use the `export` directive in your bash shell to set all of the environment variables [listed in the file above for the current shell session](https://github.com/Shabang-Systems/simon/blob/main/.env.example).
+**To do so, populate [this `.env` file](https://github.com/Shabang-Systems/simon/blob/main/.env.example) and place it in the directory where you run python.**
 
 Values set in your shell will override those in the `.env` file.
 
